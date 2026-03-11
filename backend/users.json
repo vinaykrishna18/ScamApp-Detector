@@ -1,0 +1,8 @@
+{
+  "king777@gmail.com": {
+    "name": "king",
+    "email": "king777@gmail.com",
+    "phone": null,
+    "password": "scrypt:32768:8:1$j9lbOeq7k32zOdyH$8b23259d4b46370b1f90b7d5f9a1f01ac58e832b2a3e1ace92e5a7662d39a6b2d096cec4b97f39a5383dfa23725eb18c5048aa45b16e7f49831af228cf23351e"
+  }
+}
